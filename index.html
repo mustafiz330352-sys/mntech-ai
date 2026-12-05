@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Mustafizur Rahman — executive leadership experience across diverse corporate sectors, with recent work in AI integration, automation, and web development. Explore MN Tech.ai projects.">
     <meta name="theme-color" content="#0b0f19">
-    <title>MN Tech.ai | AI Integration, Automation & Web Development</title>
+    <title>MN Tech.ai | AI Integration, Automation, Web & Cybersecurity</title>
     <style>
         :root {
             --bg: #0b0f19;
@@ -18,13 +18,13 @@
         }
 
         * { box-sizing: border-box; }
-        html { scroll-behavior: smooth; scroll-padding-top: 110px; }
+        html { scroll-behavior: smooth; scroll-padding-top: 78px; }
         body {
             margin: 0;
             background: var(--bg);
             color: var(--text);
             font-family: Arial, Helvetica, sans-serif;
-            line-height: 1.7;
+            line-height: 1.65;
         }
         a { color: inherit; }
         a, button { -webkit-tap-highlight-color: transparent; }
@@ -32,12 +32,14 @@
             outline: 3px solid var(--accent);
             outline-offset: 5px;
         }
+
         .container { width: min(1160px, 90%); margin: auto; }
+
         header {
             position: sticky;
             top: 0;
-            z-index: 20;
-            background: rgba(11, 15, 25, .97);
+            z-index: 50;
+            background: #0b0f19;
             border-bottom: 1px solid var(--border);
         }
         .nav {
@@ -45,10 +47,9 @@
             align-items: center;
             justify-content: space-between;
             gap: 20px;
-            padding: 18px 0;
+            padding: 14px 0;
         }
-        
-        /* লোগো মূল স্টাইল - MN Tech এবং .ai উভয় অংশই উজ্জ্বল ও প্রমিনেন্ট সাদা করা হয়েছে */
+
         .logo {
             text-decoration: none;
             font-size: 24px;
@@ -60,11 +61,8 @@
             align-items: center;
             gap: 10px;
         }
-        .logo span {
-            color: #ffffff !important;
-        }
-        
-        /* লোগো বক্স এবং প্রমিনেন্ট বোল্ড সাদা স্পার্ক আইকন */
+        .logo span { color: #ffffff !important; }
+
         .logo-box {
             display: inline-flex;
             align-items: center;
@@ -85,17 +83,20 @@
         .desktop-nav a, .mobile-nav a { text-decoration: none; }
         .desktop-nav a:hover { color: var(--accent); }
         .mobile-nav { display: none; }
-        section { padding: 80px 0; }
+
+        section { padding: 44px 0; }
         .hero {
-            padding: 90px 0;
+            padding: 52px 0;
             background: radial-gradient(ellipse at top left, #24214c 0, transparent 65%);
         }
-        .hero-grid, .two-col {
+
+        .hero-grid {
             display: grid;
             grid-template-columns: 1.4fr 1fr;
             align-items: center;
-            gap: 48px;
+            gap: 40px;
         }
+
         .eyebrow {
             color: #b5b7ff;
             font-size: 13px;
@@ -103,14 +104,16 @@
             letter-spacing: 1.7px;
             text-transform: uppercase;
         }
+
         h1, h2, h3 { line-height: 1.2; margin-top: 0; }
-        h1 { font-size: clamp(36px, 5vw, 58px); margin: 20px 0; }
+        h1 { font-size: clamp(36px, 5vw, 58px); margin: 18px 0; }
         h1 span { color: var(--accent); }
-        h2 { font-size: clamp(28px, 4vw, 38px); margin: 12px 0 20px; }
+        h2 { font-size: clamp(28px, 4vw, 38px); margin: 10px 0 16px; }
         h3 { font-size: 21px; }
         p { color: var(--muted); }
         .lead { font-size: 18px; }
-        .buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+
+        .buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
         .btn {
             display: inline-flex;
             align-items: center;
@@ -130,12 +133,14 @@
         .btn:hover { border-color: var(--accent); }
         .primary { background: var(--primary); border-color: var(--primary); }
         .whatsapp { background: #087c55; border-color: #087c55; }
+
         .card {
             background: var(--card);
             border: 1px solid var(--border);
             border-radius: 22px;
-            padding: 28px;
+            padding: 26px;
         }
+
         .profile { text-align: center; }
         .profile img {
             display: block;
@@ -144,7 +149,7 @@
             object-fit: cover;
             object-position: center;
             border-radius: 15px;
-            margin-bottom: 24px;
+            margin-bottom: 20px;
             background: #202a3d;
         }
         .profile h2 { font-size: 25px; }
@@ -157,76 +162,140 @@
             color: #d7ddec;
             font-size: 12px;
         }
+
         .stats {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
             gap: 16px;
-            margin-top: 32px;
-            padding-top: 24px;
+            margin-top: 28px;
+            padding-top: 20px;
             border-top: 1px solid var(--border);
         }
         .stats strong { display: block; font-size: 21px; }
         .stats small { color: var(--muted); }
+
         .band {
-            padding: 30px 0;
+            padding: 18px 0;
             border-block: 1px solid var(--border);
             text-align: center;
         }
-        .section-heading { max-width: 750px; margin: 0 auto 38px; text-align: center; }
+
+        .section-heading { max-width: 750px; margin: 0 auto 24px; text-align: center; }
+
         .grid {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
-            gap: 24px;
+            gap: 22px;
         }
+
+        .vision-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .vision-box {
+            max-width: 920px;
+            margin: 0 auto;
+        }
+
+        /* Right-side long full-page wide vertical card */
+        .service-wide-right {
+            grid-column: 1 / -1;
+            justify-self: end;
+            width: 100%;
+            max-width: 820px;
+            min-height: 520px;
+            display: flex;
+            flex-direction: column;
+        }
+        .service-vertical-stack {
+            list-style: none;
+            padding: 0;
+            margin: 16px 0 22px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            flex-grow: 1;
+        }
+        .service-vertical-stack li {
+            padding: 14px 16px;
+            border-radius: 12px;
+            background: rgba(255, 255, 255, 0.03);
+            border-left: 4px solid var(--accent);
+        }
+        .service-vertical-stack strong {
+            display: block;
+            color: var(--text);
+            font-size: 14.5px;
+            margin-bottom: 4px;
+        }
+        .service-vertical-stack span {
+            color: var(--muted);
+            font-size: 13.5px;
+        }
+
         .project, .service { display: flex; flex-direction: column; }
         .project .buttons, .service .buttons { margin-top: auto; padding-top: 16px; }
         .project p { flex-grow: 1; }
-        .project-type { font-size: 12px; color: #b5b7ff; margin-bottom: 14px; }
+        .project-type { font-size: 12px; color: #b5b7ff; margin-bottom: 12px; }
         .price { color: white; font-size: 23px; font-weight: 700; }
         .price small { font-size: 13px; font-weight: 400; color: var(--muted); }
         .subtle { background: #0e1422; border-block: 1px solid var(--border); }
-        ul { padding-left: 22px; color: var(--muted); }
-        .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+
+        .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
         .contact-address { overflow-wrap: anywhere; }
-        footer { padding: 40px 0; border-top: 1px solid var(--border); text-align: center; }
-        footer .container { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+
+        footer { padding: 36px 0; border-top: 1px solid var(--border); text-align: center; }
+        footer .container { display: flex; flex-direction: column; align-items: center; gap: 12px; }
         footer p { margin: 0; font-size: 14px; color: var(--text); }
-        .floating {
-            position: fixed;
-            bottom: 20px;
-            right: 20px;
-            z-index: 30;
-            box-shadow: 0 8px 28px #0008;
-        }
+
         .skip { position: absolute; left: -9999px; }
-        .skip:focus { left: 10px; top: 10px; background: white; color: black; z-index: 50; padding: 10px; }
+        .skip:focus { left: 10px; top: 10px; background: white; color: black; z-index: 60; padding: 10px; }
+
+        #about,
+        #vision,
+        #services,
+        #work,
+        #location,
+        #contact {
+            scroll-margin-top: 78px;
+        }
+
         @media (max-width: 900px) {
-            .hero-grid, .two-col { grid-template-columns: 1fr; }
+            .hero-grid { grid-template-columns: 1fr; }
             .profile { max-width: 440px; width: 100%; margin: auto; }
             .grid { grid-template-columns: repeat(2, 1fr); }
+            .service-wide-right {
+                grid-column: 1 / -1;
+                max-width: 100%;
+                min-height: auto;
+            }
             .desktop-nav { display: none; }
             .mobile-nav { display: block; }
             .mobile-nav summary { cursor: pointer; padding: 8px; }
             .mobile-nav nav {
                 position: absolute;
                 right: 5%;
-                top: 75px;
+                top: 72px;
                 display: grid;
                 gap: 12px;
-                padding: 22px;
+                padding: 20px;
                 background: var(--card);
                 border: 1px solid var(--border);
                 border-radius: 12px;
             }
         }
+
         @media (max-width: 600px) {
-            section { padding: 55px 0; }
-            .hero { padding: 55px 0; }
-            .grid, .contact-grid { grid-template-columns: 1fr; }
-            .card { padding: 23px; }
+            section { padding: 40px 0; }
+            .hero { padding: 44px 0; }
+            .grid, .vision-grid, .contact-grid { grid-template-columns: 1fr; }
+            .card { padding: 22px; }
             .stats { gap: 10px; }
             .stats strong { font-size: 18px; }
         }
+
         @media (prefers-reduced-motion: reduce) {
             html { scroll-behavior: auto; }
         }
@@ -237,7 +306,6 @@
 
     <header>
         <div class="container nav">
-            <!-- হেডারের লোগো -->
             <a class="logo" href="#home">
                 <span class="logo-box">
                     <svg viewBox="0 0 24 24"><path d="M11 21v-7H7l7-12v7h4l-7 12z"/></svg>
@@ -246,23 +314,23 @@
             </a>
 
             <nav class="desktop-nav" aria-label="Main navigation">
-                <a href="file:///C:/Users/user/Desktop/mntechai/index.html#about">About</a>
-                <a href="url?id=3">Vision</a>
-                <a href="file:///C:/Users/user/Desktop/mntechai/index.html#services">Services</a>
-                <a href="file:///C:/Users/user/Desktop/mntechai/index.html#work">Portfolio</a>
-                <a href="file:///C:/Users/user/Desktop/mntechai/index.html#location">Location</a>
-                <a href="file:///C:/Users/user/Desktop/mntechai/index.html#contact">Contact</a>
+                <a href="#about">About</a>
+                <a href="#vision">Vision</a>
+                <a href="#services">Services</a>
+                <a href="#work">Portfolio</a>
+                <a href="#location">Location</a>
+                <a href="#contact">Contact</a>
             </nav>
 
             <details class="mobile-nav">
                 <summary>Menu</summary>
                 <nav aria-label="Mobile navigation">
-                    <a href="file:///C:/Users/user/Desktop/mntechai/index.html#about">About</a>
-                    <a href="url?id=3">Vision</a>
-                    <a href="file:///C:/Users/user/Desktop/mntechai/index.html#services">Services</a>
-                    <a href="file:///C:/Users/user/Desktop/mntechai/index.html#work">Portfolio</a>
-                    <a href="file:///C:/Users/user/Desktop/mntechai/index.html#location">Location</a>
-                    <a href="file:///C:/Users/user/Desktop/mntechai/index.html#contact">Contact</a>
+                    <a href="#about">About</a>
+                    <a href="#vision">Vision</a>
+                    <a href="#services">Services</a>
+                    <a href="#work">Portfolio</a>
+                    <a href="#location">Location</a>
+                    <a href="#contact">Contact</a>
                 </nav>
             </details>
         </div>
@@ -272,7 +340,7 @@
         <section id="home" class="hero">
             <div class="container hero-grid">
                 <div>
-                    <span class="eyebrow">AI Integration · Automation · Web Development</span>
+                    <span class="eyebrow">AI INTEGRATION · AUTOMATION · WEB DEVELOPMENT · CYBERSECURITY</span>
                     <h1>Business Experience.<br><span>Modern Digital Solutions.</span></h1>
 
                     <p class="lead">
@@ -283,33 +351,34 @@
                     </p>
 
                     <div class="buttons">
-                        <a class="btn primary" href="file:///C:/Users/user/Desktop/mntechai/url?id=8">Book a 15-min Call</a>
-                        <a class="btn whatsapp" href="file:///C:/Users/user/Desktop/mntechai/url?id=9" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
+                        <a class="btn primary" href="#contact">Book a 15-min Call</a>
+                        <a class="btn whatsapp" href="https://wa.me/8801711330352" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
                         <a class="btn" href="https://www.linkedin.com/in/mustafizur-rahman-35372a1a2" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
                         <a class="btn" href="https://github.com/mustafiz330352-sys" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
                         <a class="btn" href="https://mntechai.netlify.app/" target="_blank" rel="noopener noreferrer">Netlify Live Site ↗</a>
-                        <a class="btn" href="file:///C:/Users/user/Desktop/mntechai/index.html#work">Explore Projects</a>
+                        <a class="btn" href="#work">Explore Projects</a>
                     </div>
 
                     <div class="stats">
                         <div><strong>25+ Years</strong><small>Corporate leadership</small></div>
                         <div><strong>Recent Years</strong><small>AI &amp; automation</small></div>
-                        <div><strong>6 Projects</strong><small>Portfolio collection</small></div>
+                        <div><strong>7 Projects</strong><small>Portfolio collection</small></div>
                     </div>
                 </div>
 
                 <aside class="card profile" aria-label="About Mustafizur Rahman">
                     <img src="./photo.jpg" alt="Mustafizur Rahman" width="420" height="340">
                     <h2>Mustafizur Rahman</h2>
-                    <p>AI Integration &amp; Automation Specialist</p>
+                    <p>AI Integration, Automation &amp; Cybersecurity</p>
                     <div>
                         <span class="tag">n8n / Make</span>
                         <span class="tag">WordPress</span>
                         <span class="tag">Shopify</span>
                         <span class="tag">AI APIs</span>
+                        <span class="tag">Cybersecurity</span>
                     </div>
                     <div class="buttons" style="justify-content:center">
-                        <a class="btn primary" href="file:///C:/Users/user/Desktop/mntechai/index.html#contact">Get in Touch</a>
+                        <a class="btn primary" href="#contact">Get in Touch</a>
                     </div>
                 </aside>
             </div>
@@ -323,38 +392,57 @@
         </div>
 
         <section id="about">
-            <div class="container two-col">
-                <div>
-                    <span class="eyebrow">About MN Tech.ai</span>
-                    <h2>Executive Experience Meets Digital Execution</h2>
+            <div class="container">
+                <span class="eyebrow">About MN Tech.ai</span>
+                <h2>Executive Experience Meets Digital Execution</h2>
+                <p>
+                    With over 25 years of hands-on executive leadership—reporting directly to Managing Directors as Second-in-Command across multi-sector enterprises and managing 800+ security personnel overall (including 350 security guards at HREL Group alongside 1,200+ engineers, staff, and contractors)—Mustafizur Rahman, founder of MN Tech.ai, brings proven governance and practical risk discipline to the digital space.
+                </p>
+                <p>
+                    Today, I combine AI integration, workflow automation, full-stack web
+                    development, and AI-powered cybersecurity to protect websites, harden
+                    accounts and domains, and streamline business operations shaped around
+                    practical business needs worldwide.
+                </p>
+            </div>
+        </section>
+
+        <section id="vision" class="subtle">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow">My Vision</span>
+                    <h2>Practical Systems Built to Scale and Protect</h2>
                     <p>
-                        I bring more than 25 years of executive leadership across
-                        different corporate sectors. My AI and automation experience
-                        belongs to the last few years—not to that entire career.
-                    </p>
-                    <p>
-                        Through MN Tech.ai, I focus on websites, workflow automation,
-                        and AI integrations shaped around practical business needs.
+                        My vision is to turn executive operational discipline into reliable AI automation,
+                        clear digital experiences, and resilient web security that save time and support
+                        sustainable growth.
                     </p>
                 </div>
-                <div id="vision" class="card">
-                    <span class="eyebrow">My Vision</span>
-                    <h3>Build Useful Systems, Not Just Attractive Pages</h3>
-                    <p>
-                        My aim is to help businesses reduce repetitive tasks,
-                        present their services clearly, and make customer
-                        communication easier.
-                    </p>
-                    <ul>
-                        <li>Understand the business requirement first</li>
-                        <li>Agree on scope and deliverables before starting</li>
-                        <li>Explain project capabilities and limitations honestly</li>
-                    </ul>
+
+                <div class="card vision-box">
+                    <div class="vision-grid">
+                        <div>
+                            <h3>Eliminate Manual Bottlenecks</h3>
+                            <p>Automate repetitive workflows so teams can focus on high-value decisions.</p>
+                        </div>
+                        <div>
+                            <h3>Clarity Before Complexity</h3>
+                            <p>Design intuitive websites and systems tailored to real business goals.</p>
+                        </div>
+                        <div>
+                            <h3>Security by Design</h3>
+                            <p>Protect domains, accounts, and data with practical hardening from day one.</p>
+                        </div>
+                        <div>
+                            <h3>Honest Scope &amp; Execution</h3>
+                            <p>Align on clear deliverables, timelines, and real capabilities upfront.</p>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <section id="services" class="subtle">
+        <section id="services">
             <div class="container">
                 <div class="section-heading">
                     <span class="eyebrow">Services</span>
@@ -367,21 +455,46 @@
                         <h3>AI &amp; Workflow Automation</h3>
                         <p>Workflow planning and integrations using n8n, Make, APIs, and business tools.</p>
                         <p class="price">$50 <small>starting price</small></p>
-                        <div class="buttons"><a class="btn primary" href="url?id=7">Discuss Scope</a></div>
+                        <div class="buttons"><a class="btn primary" href="#contact">Discuss Scope</a></div>
                     </article>
 
                     <article class="card service">
                         <h3>Email &amp; WhatsApp Workflows</h3>
                         <p>Lead notifications and follow-up workflows, subject to platform access and API requirements.</p>
                         <p class="price">$40 <small>starting price</small></p>
-                        <div class="buttons"><a class="btn primary" href="file:///C:/Users/user/Desktop/mntechai/index.html#contact">Discuss Scope</a></div>
+                        <div class="buttons"><a class="btn primary" href="#contact">Discuss Scope</a></div>
                     </article>
 
                     <article class="card service">
                         <h3>Websites &amp; E-Commerce</h3>
                         <p>Business websites, storefront interfaces, and chatbot integration options based on your requirements.</p>
                         <p class="price">$80 <small>starting price</small></p>
-                        <div class="buttons"><a class="btn primary" href="file:///C:/Users/user/Desktop/mntechai/index.html#contact">Discuss Scope</a></div>
+                        <div class="buttons"><a class="btn primary" href="#contact">Discuss Scope</a></div>
+                    </article>
+
+                    <article class="card service service-wide-right">
+                        <h3>AI-Powered Cybersecurity &amp; Web Hardening</h3>
+                        <p>Practical web protection, domain email security, and access hardening built to keep business websites, accounts, and automated workflows resilient.</p>
+                        <ul class="service-vertical-stack">
+                            <li>
+                                <strong>Website &amp; DNS Protection</strong>
+                                <span>Cloudflare configuration, SSL/TLS enforcement, and firewall/bot mitigation.</span>
+                            </li>
+                            <li>
+                                <strong>Email Authentication</strong>
+                                <span>SPF, DKIM, and DMARC setup to prevent spoofing and protect domain reputation.</span>
+                            </li>
+                            <li>
+                                <strong>Account &amp; Workflow Security</strong>
+                                <span>Two-factor authentication (2FA), least-privilege access, and API/webhook safety.</span>
+                            </li>
+                            <li>
+                                <strong>Security Audit &amp; Hardening</strong>
+                                <span>Actionable vulnerability checks and clear remediation steps for growing businesses.</span>
+                            </li>
+                        </ul>
+                        <p class="price">$60 <small>starting price</small></p>
+                        <div class="buttons"><a class="btn primary" href="#contact">Discuss Scope</a></div>
                     </article>
                 </div>
 
@@ -393,7 +506,7 @@
             </div>
         </section>
 
-        <section id="work">
+        <section id="work" class="subtle">
             <div class="container">
                 <div class="section-heading">
                     <span class="eyebrow">Portfolio</span>
@@ -412,7 +525,7 @@
                         <p>A digital agency website concept for my portfolio.</p>
                         <div class="buttons">
                             <a class="btn primary" href="https://aurelia-digital-website.netlify.app/" target="_blank" rel="noopener noreferrer">View Live Site ↗</a>
-                            <a class="btn" href="url?id=14" target="_blank" rel="noopener noreferrer">View Code ↗</a>
+                            <a class="btn" href="https://github.com/mustafiz330352-sys" target="_blank" rel="noopener noreferrer">View Code ↗</a>
                         </div>
                     </article>
 
@@ -421,7 +534,7 @@
                         <h3>Craftlabel Premium Menswear</h3>
                         <p>A menswear storefront website concept for my portfolio.</p>
                         <div class="buttons">
-                            <a class="btn primary" href="url?id=15" target="_blank" rel="noopener noreferrer">View Live Site ↗</a>
+                            <a class="btn primary" href="https://craftlabel-premium-menswear.netlify.app/" target="_blank" rel="noopener noreferrer">View Live Site ↗</a>
                             <a class="btn" href="https://github.com/mustafiz330352-sys/Craftlabel-Premium-Menswear" target="_blank" rel="noopener noreferrer">View Code ↗</a>
                         </div>
                     </article>
@@ -432,7 +545,7 @@
                         <p>An education institute website demo for my portfolio.</p>
                         <div class="buttons">
                             <a class="btn primary" href="https://veritas-institute-demo-1.netlify.app/" target="_blank" rel="noopener noreferrer">View Live Site ↗</a>
-                            <a class="btn" href="file:///C:/Users/user/Desktop/mntechai/index.html#home8" target="_blank" rel="noopener noreferrer">View Code ↗</a>
+                            <a class="btn" href="https://github.com/mustafiz330352-sys" target="_blank" rel="noopener noreferrer">View Code ↗</a>
                         </div>
                     </article>
 
@@ -451,7 +564,18 @@
                         <h3>Aether News</h3>
                         <p>A news and media website concept for my portfolio.</p>
                         <div class="buttons">
-                            <a class="btn primary" href="file:///C:/Users/user/Desktop/mntechai/index.html#about1" target="_blank" rel="noopener noreferrer">View Live Site ↗</a>
+                            <a class="btn primary" href="https://mustafiz-aether-news.netlify.app/" target="_blank" rel="noopener noreferrer">View Live Site ↗</a>
+                            <a class="btn" href="https://github.com/mustafiz330352-sys" target="_blank" rel="noopener noreferrer">View Code ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="card project">
+                        <span class="project-type">AI Tool · Career &amp; Hiring</span>
+                        <h3>MN Tech.ai Talent &amp; Career Intelligence Suite</h3>
+                        <p>Resume-to-JD ATS Match Score, Resume &amp; Cover Letter Tailor, AI Mock Interviewer, and Multi-Candidate Recruiter Ranking powered by Gemini API.</p>
+                        <div class="buttons">
+                            <a class="btn primary" href="file:///C:/Users/user/Desktop/Advanced%20AI%20Dashboard/mntech-career-english.html" target="_blank" rel="noopener noreferrer">Open English App ↗</a>
+                            <a class="btn" href="file:///C:/Users/user/Desktop/Advanced%20AI%20Dashboard/AI%20Resume%20Matcher%20App%20Development%20Bangla.html" target="_blank" rel="noopener noreferrer">বাংলা ভার্সন ↗</a>
                         </div>
                     </article>
 
@@ -460,15 +584,15 @@
                         <h3>MN Tech.ai</h3>
                         <p>My own service and portfolio website for AI integration, automation, and web development.</p>
                         <div class="buttons">
-                            <a class="btn primary" href="file:///C:/Users/user/Desktop/mntechai/url?id=12" target="_blank" rel="noopener noreferrer">View Live Site ↗</a>
-                            <a class="btn" href="https://github.com/mustafiz330352-sys/mntech-ai" target="_blank" rel="noopener noreferrer">View Code ↗</a>
+                            <a class="btn primary" href="https://mntechai.netlify.app/" target="_blank" rel="noopener noreferrer">View Live Site ↗</a>
+                            <a class="btn" href="https://github.com/mustafiz330352-sys/mntechai" target="_blank" rel="noopener noreferrer">View Code ↗</a>
                         </div>
                     </article>
                 </div>
             </div>
         </section>
 
-        <section id="location" class="subtle">
+        <section id="location">
             <div class="container">
                 <span class="eyebrow">Location</span>
                 <h2>Based in Dhaka, Bangladesh</h2>
@@ -477,7 +601,7 @@
             </div>
         </section>
 
-        <section id="contact">
+        <section id="contact" class="subtle">
             <div class="container">
                 <div class="section-heading">
                     <span class="eyebrow">Contact</span>
@@ -489,13 +613,13 @@
                     <div class="card">
                         <h3>Email or WhatsApp</h3>
                         <p class="contact-address">
-                            <a href="file:///C:/Users/user/Desktop/mntechai/url?id=24">mustafiz330352@gmail.com</a>
+                            <a href="mailto:mustafiz330352@gmail.com">mustafiz330352@gmail.com</a>
                         </p>
                         <p>
                             <a href="tel:+8801711330352">+880 1711-330352</a>
                         </p>
                         <div class="buttons">
-                            <a class="btn primary" href="mailto:mustafiz330352@gmail.com?subject=Project%20Inquiry">Email Me</a>
+                            <a class="btn primary" href="https://mail.google.com/mail/?view=cm&fs=1&to=mustafiz330352@gmail.com&su=Project%20Inquiry" target="_blank" rel="noopener noreferrer">Email Me</a>
                             <a class="btn whatsapp" href="https://wa.me/8801711330352" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
                         </div>
                     </div>
@@ -507,7 +631,7 @@
                             and a short description of your project.
                             I will reply to confirm availability.
                         </p>
-                        <a class="btn primary" href="mailto:mustafiz330352@gmail.com?subject=Request%20for%20a%2015-minute%20call">Book a 15-min Call</a>
+                        <a class="btn primary" href="https://mail.google.com/mail/?view=cm&fs=1&to=mustafiz330352@gmail.com&su=Request%20for%20a%2015-minute%20call" target="_blank" rel="noopener noreferrer">Book a 15-min Call</a>
                         <p style="font-size:13px">
                             This opens your email app. The call is confirmed
                             only after we agree on a time.
@@ -520,7 +644,6 @@
 
     <footer>
         <div class="container">
-            <!-- ফুটারের লোগো: হেডারের মতো হুবহু প্রমিনেন্ট এবং সাদা -->
             <a class="logo" href="#home" style="margin-bottom: 15px; display: inline-flex;">
                 <span class="logo-box">
                     <svg viewBox="0 0 24 24"><path d="M11 21v-7H7l7-12v7h4l-7 12z"/></svg>
