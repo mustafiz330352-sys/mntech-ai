@@ -1,5 +1,251 @@
 <!DOCTYPE html>
 <html lang="en">
+ <style id="mntech-btn-match">
+  #portfolio a[href*="file:///C:/Users/user/Desktop/mn-tech-ai%20projects/mntechai/amazon-review-demo%20index.html"],
+  #portfolio a[href*="file:///C:/Users/user/Desktop/Advanced%20AI%20Dashboard/mntech-career-english.html"],
+  #portfolio a[href*="file:///C:/Users/user/Desktop/Advanced%20AI%20Dashboard/AI%20Resume%20Matcher%20App%20Development%20Bangla.html"],
+  #portfolio a[href*="https://mntechai.netlify.app/"],
+  #portfolio a[href*="https://github.com/mustafiz330352-sys/mntechai"],
+  #portfolio a[href*="amazon-review"],
+  #portfolio a[href*="mntech-career"] {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 10px 16px !important;
+    border-radius: 10px !important;
+    background: #6366f1 !important;
+    color: #ffffff !important;
+    border: 1px solid #6366f1 !important;
+    font-weight: 600 !important;
+    text-decoration: none !important;
+    opacity: 1 !important;
+  }
+
+  #portfolio a[href*="file:///C:/Users/user/Desktop/mn-tech-ai%20projects/mntechai/amazon-review-demo%20index.html"]:hover,
+  #portfolio a[href*="file:///C:/Users/user/Desktop/Advanced%20AI%20Dashboard/mntech-career-english.html"]:hover,
+  #portfolio a[href*="file:///C:/Users/user/Desktop/Advanced%20AI%20Dashboard/AI%20Resume%20Matcher%20App%20Development%20Bangla.html"]:hover,
+  #portfolio a[href*="https://mntechai.netlify.app/"]:hover,
+  #portfolio a[href*="https://github.com/mustafiz330352-sys/mntechai"]:hover,
+  #portfolio a[href*="amazon-review"]:hover,
+  #portfolio a[href*="mntech-career"]:hover {
+    background: #4f46e5 !important;
+    border-color: #4f46e5 !important;
+  }
+  <style>
+  /* 1. স্কিল ট্যাগগুলো আবার সুন্দর পিল/বক্স স্টাইলে ফিরিয়ে আনা */
+  .profile-tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 12px;
+  }
+
+  .profile-tags span {
+    background: rgba(99, 102, 241, 0.14);
+    border: 1px solid rgba(99, 102, 241, 0.35);
+    color: #e2e8f0;
+    padding: 5px 11px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 500;
+  }
+
+  /* 2. Expertise in AI Tools বক্স ও ডাবল বুলেট বন্ধ করা */
+  .ai-tools-box {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    text-align: left;
+  }
+
+  .ai-tools-title {
+    font-size: 12px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: rgba(226, 232, 240, 0.75);
+    margin-bottom: 6px;
+  }
+
+  .ai-tools-list {
+    list-style: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .ai-tools-list li {
+    list-style-type: none !important;
+  }
+
+  .ai-tools-list a {
+    color: #f3c64f !important;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .ai-tools-list a:hover {
+    text-decoration: underline;
+  }
+  .portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+@media (max-width: 700px) {
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+  }
+}.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+@media (max-width: 700px) {
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 1024px) {
+  .cyber-4-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .cyber-4-grid {
+    grid-template-columns: 1fr !important;
+  }
+}/* Portfolio cards: wide & clean on narrow/sidebar viewports */
+#work .project-card,
+[id*="portfolio"] .project-card {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+}
+
+@media (max-width: 900px) {
+  #work [style*="grid-template-columns"],
+  #work .projects,
+  #work .portfolio-grid,
+  [id*="portfolio"] [style*="grid-template-columns"] {
+    grid-template-columns: 1fr !important;
+  }
+}/* Force wide 1-column cards in Portfolio so cards are wide, not tall/narrow */
+#work [style*="grid-template-columns"],
+#work .grid,
+/* Portfolio cards: side by side */
+#work [style*="grid-template-columns"],
+#work .grid,
+#work .projects,
+#work .projects-grid,
+#work .portfolio-grid,
+[id*="portfolio"] [style*="grid-template-columns"],
+[id*="portfolio"] .grid,
+[id*="portfolio"] .projects-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 14px !important;
+  align-items: stretch !important;
+}
+
+#work .project-card,
+[id*="portfolio"] .project-card {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  padding: 14px !important;
+  box-sizing: border-box !important;
+}
+
+#work .project-links,
+[id*="portfolio"] .project-links {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 8px !important;
+}
+
+#work .project-links a,
+[id*="portfolio"] .project-links a {
+  padding: 8px 10px !important;
+  font-size: 0.82rem !important;
+  white-space: nowrap !important;
+}/* Final clean layout for Portfolio cards & buttons */
+#work [style*="grid-template-columns"],
+#work .grid,
+#work .projects,
+#work .projects-grid,
+#work .portfolio-grid,
+[id*="portfolio"] [style*="grid-template-columns"],
+[id*="portfolio"] .grid,
+[id*="portfolio"] .projects-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 16px !important;
+  align-items: stretch !important;
+}
+
+#work .project-card,
+[id*="portfolio"] .project-card {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+  display: flex !important;
+  flex-direction: column !important;
+  padding: 16px !important;
+}
+
+#work .project-links,
+[id*="portfolio"] .project-links {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 8px !important;
+  margin-top: auto !important;
+  padding-top: 12px !important;
+}
+
+#work .project-links a,
+[id*="portfolio"] .project-links a,
+#work .btn,
+[id*="portfolio"] .btn {
+  background: #D4AF37 !important;
+  color: #0b0f19 !important;
+  border: 1px solid #D4AF37 !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  padding: 8px 12px !important;
+  border-radius: 8px !important;
+  white-space: nowrap !important;
+}
+
+@media (max-width: 540px) {
+  #work [style*="grid-template-columns"],
+  #work .grid,
+  #work .projects,
+  #work .projects-grid,
+  #work .portfolio-grid,
+  [id*="portfolio"] [style*="grid-template-columns"],
+  [id*="portfolio"] .grid,
+  [id*="portfolio"] .projects-grid {
+    grid-template-columns: 1fr !important;
+  }
+}#work [style*="grid-template-columns"],
+#work .grid,
+#work .projects,
+#work .projects-grid,
+#work .portfolio-grid,
+[id*="portfolio"] [style*="grid-template-columns"] {
+  grid-template-columns: minmax(0, 1fr) !important;
+}
+</style>
+</style>   
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -298,9 +544,282 @@
 
         @media (prefers-reduced-motion: reduce) {
             html { scroll-behavior: auto; }
-        }
+        }/* Stop any card from floating over #location or overlapping neighboring text */
+/* Keep portfolio cards visible without clipping or breaking layout */
+#work,
+#work .container,
+#work .grid,
+#work .projects,
+#work .projects-grid,
+#work .portfolio-grid,
+#work .project-card,
+#location {
+  overflow: visible !important;
+  position: static !important;
+  height: auto !important;
+  max-height: none !important;
+  transform: none !important;
+}
+
+#work .project-card {
+  display: block !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  float: none !important;
+  clear: both !important;
+  box-sizing: border-box !important;
+}
     </style>
 </head>
+<script>
+  (function () {
+    var style = document.createElement("style");
+    style.id = "mntech-instant-fix";
+    style.textContent = `
+      /* 1. Services ভেতরের sub-item বক্সগুলো কমপ্যাক্ট করা যাতে Cybersecurity কার্ড লম্বা না হয় */
+      #services li,
+      #services .clean-list > div,
+      #services [class*="item"] {
+        padding: 10px 14px !important;
+        margin-bottom: 8px !important;
+        border-radius: 10px !important;
+      }
+
+      /* 2. Portfolio-এর সব কার্ডকে একই বক্স স্টাইলে আনা */
+      #portfolio article,
+      #portfolio .project-card,
+      #portfolio .portfolio-card,
+      #portfolio .card {
+        background: #111624 !important;
+        border: 1px solid rgba(255, 255, 255, 0.14) !important;
+        border-radius: 16px !important;
+        padding: 22px !important;
+        display: flex !important;
+        flex-direction: column !important;
+        height: 100% !important;
+      }
+
+      /* 3. Portfolio-এর সব অ্যাকশন বাটনে দৃশ্যমান রঙ দেওয়া */
+      #portfolio a[href*="url?id="],
+      #portfolio article a,
+      #portfolio .btn {
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        width: fit-content !important;
+        padding: 9px 15px !important;
+        border-radius: 10px !important;
+        background: #6366f1 !important;
+        color: #ffffff !important;
+        border: 1px solid #6366f1 !important;
+        text-decoration: none !important;
+        font-weight: 600 !important;
+        opacity: 1 !important;
+      }
+
+      #portfolio a[href*="url?id="]:hover,
+      #portfolio article a:hover,
+      #portfolio .btn:hover {
+        background: #4f46e5 !important;
+        border-color: #4f46e5 !important;
+      }
+    `;
+    document.head.appendChild(style);
+  })();
+</script>
+<script>
+(function () {
+  function fixCardsAndButtons() {
+    // 1. Services সেকশনের সব কার্ড ও বাটন ঠিক করা
+    var servicesSec = document.querySelector('#services') || document.querySelector('section[id*="service"]');
+    if (servicesSec) {
+      var sCards = servicesSec.querySelectorAll('article, .service-card, .card');
+      sCards.forEach(function (card) {
+        card.style.setProperty('background', '#111624', 'important');
+        card.style.setProperty('border', '1px solid rgba(148, 163, 184, 0.25)', 'important');
+        card.style.setProperty('border-radius', '16px', 'important');
+        card.style.setProperty('padding', '24px', 'important');
+        card.style.setProperty('display', 'flex', 'important');
+        card.style.setProperty('flex-direction', 'column', 'important');
+        card.style.setProperty('box-sizing', 'border-box', 'important');
+      });
+
+      var sButtons = servicesSec.querySelectorAll('a, button');
+      sButtons.forEach(function (btn) {
+        if (btn.textContent && btn.textContent.trim().length > 0) {
+          btn.style.setProperty('display', 'inline-flex', 'important');
+          btn.style.setProperty('align-items', 'center', 'important');
+          btn.style.setProperty('justify-content', 'center', 'important');
+          btn.style.setProperty('width', 'fit-content', 'important');
+          btn.style.setProperty('margin-top', 'auto', 'important');
+          btn.style.setProperty('padding', '10px 18px', 'important');
+          btn.style.setProperty('border-radius', '10px', 'important');
+          btn.style.setProperty('background-color', '#6366f1', 'important');
+          btn.style.setProperty('background', '#6366f1', 'important');
+          btn.style.setProperty('color', '#ffffff', 'important');
+          btn.style.setProperty('border', '1px solid #6366f1', 'important');
+          btn.style.setProperty('text-decoration', 'none', 'important');
+          btn.style.setProperty('font-weight', '600', 'important');
+          btn.style.setProperty('opacity', '1', 'important');
+        }
+      });
+    }
+
+    // 2. Portfolio সেকশনের সব কার্ড ও বাটন ঠিক করা
+    var portfolioSec = document.querySelector('#portfolio') || document.querySelector('#work') || document.querySelector('section[id*="portfolio"], section[id*="work"]');
+    if (portfolioSec) {
+      var pCards = portfolioSec.querySelectorAll('article, .project-card, .portfolio-card, .card');
+      pCards.forEach(function (card) {
+        card.style.setProperty('background', '#111624', 'important');
+        card.style.setProperty('border', '1px solid rgba(148, 163, 184, 0.25)', 'important');
+        card.style.setProperty('border-radius', '16px', 'important');
+        card.style.setProperty('padding', '24px', 'important');
+        card.style.setProperty('display', 'flex', 'important');
+        card.style.setProperty('flex-direction', 'column', 'important');
+        card.style.setProperty('box-sizing', 'border-box', 'important');
+      });
+
+      var pButtons = portfolioSec.querySelectorAll('a, button');
+      pButtons.forEach(function (btn) {
+        if (btn.textContent && btn.textContent.trim().length > 0) {
+          btn.style.setProperty('display', 'inline-flex', 'important');
+          btn.style.setProperty('align-items', 'center', 'important');
+          btn.style.setProperty('justify-content', 'center', 'important');
+          btn.style.setProperty('width', 'fit-content', 'important');
+          btn.style.setProperty('padding', '10px 16px', 'important');
+          btn.style.setProperty('border-radius', '10px', 'important');
+          btn.style.setProperty('background-color', '#6366f1', 'important');
+          btn.style.setProperty('background', '#6366f1', 'important');
+          btn.style.setProperty('color', '#ffffff', 'important');
+          btn.style.setProperty('border', '1px solid #6366f1', 'important');
+          btn.style.setProperty('text-decoration', 'none', 'important');
+          btn.style.setProperty('font-weight', '600', 'important');
+          btn.style.setProperty('opacity', '1', 'important');
+        }
+      });
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', fixCardsAndButtons);
+  } else {
+    fixCardsAndButtons();
+  }
+  // 3. Services সেকশনের সব "starting price" লেখা ও অ্যামাউন্ট একরকম বোল্ড ও একই রঙে করা
+    if (servicesSec) {
+      var priceEls = servicesSec.querySelectorAll('.service-price, .price-amount, .price-note, [class*="price"], strong, em, span, div, p');
+      priceEls.forEach(function (el) {
+        var txt = (el.textContent || '').trim();
+        if (txt.indexOf('starting price') !== -1 || /^\$\d+/.test(txt)) {
+          // শুধু প্রাইস ধারণকারী সরাসরি এলিমেন্ট বা টেক্সট নোড-সংলগ্ন নোডে স্টাইল দেওয়া
+          if (el.children.length === 0 || txt.indexOf('starting price') !== -1) {
+            el.style.setProperty('color', '#f3c64f', 'important');
+            el.style.setProperty('font-weight', '700', 'important');
+            el.style.setProperty('font-style', 'normal', 'important');
+            el.style.setProperty('font-size', '17px', 'important');
+            el.style.setProperty('opacity', '1', 'important');
+          }
+        }
+      });
+    }
+  window.addEventListener('load', fixCardsAndButtons);
+})();
+</script>
+<script>
+(function () {
+  function applyFinalPolish() {
+    // 1. Portfolio গ্রিড, কার্ড বক্স ও সব বাটন একরকম করা
+    var portfolioSec = document.querySelector('#portfolio') || document.querySelector('#work');
+    if (portfolioSec) {
+      var grids = portfolioSec.querySelectorAll('.projects-grid, .portfolio-grid, .grid, [class*="grid"]');
+      grids.forEach(function (g) {
+        g.style.setProperty('display', 'grid', 'important');
+        g.style.setProperty('grid-template-columns', 'repeat(auto-fit, minmax(300px, 1fr))', 'important');
+        g.style.setProperty('gap', '22px', 'important');
+        g.style.setProperty('align-items', 'stretch', 'important');
+      });
+
+      var pCards = portfolioSec.querySelectorAll('article, .project-card, .portfolio-card, .card');
+      pCards.forEach(function (card) {
+        card.style.setProperty('display', 'flex', 'important');
+        card.style.setProperty('flex-direction', 'column', 'important');
+        card.style.setProperty('height', '100%', 'important');
+        card.style.setProperty('background', '#111624', 'important');
+        card.style.setProperty('border', '1px solid rgba(148, 163, 184, 0.25)', 'important');
+        card.style.setProperty('border-radius', '16px', 'important');
+        card.style.setProperty('padding', '24px', 'important');
+        card.style.setProperty('box-sizing', 'border-box', 'important');
+      });
+
+      var pLinks = portfolioSec.querySelectorAll('a, button');
+      pLinks.forEach(function (el) {
+        var label = (el.textContent || '').trim();
+        if (label.length > 0 && !el.closest('h1, h2, h3, h4')) {
+          el.style.setProperty('display', 'inline-flex', 'important');
+          el.style.setProperty('align-items', 'center', 'important');
+          el.style.setProperty('justify-content', 'center', 'important');
+          el.style.setProperty('width', 'fit-content', 'important');
+          el.style.setProperty('padding', '10px 16px', 'important');
+          el.style.setProperty('border-radius', '10px', 'important');
+          el.style.setProperty('background', '#6366f1', 'important');
+          el.style.setProperty('background-color', '#6366f1', 'important');
+          el.style.setProperty('color', '#ffffff', 'important');
+          el.style.setProperty('border', '1px solid #6366f1', 'important');
+          el.style.setProperty('font-weight', '600', 'important');
+          el.style.setProperty('font-style', 'normal', 'important');
+          el.style.setProperty('text-decoration', 'none', 'important');
+          el.style.setProperty('opacity', '1', 'important');
+        }
+      });
+    }
+
+    // 2. Services সেকশনের সব প্রাইস একই বোল্ড ও একই রঙে করা
+    var servicesSec = document.querySelector('#services');
+    if (servicesSec) {
+      var nodes = servicesSec.querySelectorAll('div, p, span, strong, em, b, i');
+      nodes.forEach(function (node) {
+        var txt = (node.textContent || '').trim();
+        if ((txt.indexOf('starting price') !== -1 || /^\$\d+/.test(txt)) && txt.length < 40) {
+          node.style.setProperty('color', '#f3c64f', 'important');
+          node.style.setProperty('font-weight', '700', 'important');
+          node.style.setProperty('font-style', 'normal', 'important');
+          node.style.setProperty('font-size', '17px', 'important');
+          node.style.setProperty('opacity', '1', 'important');
+        }
+      });
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', applyFinalPolish);
+  } else {
+    applyFinalPolish();
+  }
+  window.addEventListener('load', applyFinalPolish);
+})();
+</script>
+<!-- Floating Up & Down Page Arrows -->
+<div id="page-scroll-arrows" style="position: fixed; right: 18px; bottom: 22px; z-index: 999; display: flex; flex-direction: column; gap: 8px;">
+  <button type="button" id="scroll-up-btn" aria-label="Scroll to top" title="Go Up" style="width: 42px; height: 42px; border-radius: 10px; border: 1px solid rgba(212, 175, 55, 0.5); background: #0b0f19; color: #D4AF37; font-size: 1.1rem; font-weight: 700; cursor: pointer;">↑</button>
+  <button type="button" id="scroll-down-btn" aria-label="Scroll to bottom" title="Go Down" style="width: 42px; height: 42px; border-radius: 10px; border: 1px solid rgba(212, 175, 55, 0.5); background: #0b0f19; color: #D4AF37; font-size: 1.1rem; font-weight: 700; cursor: pointer;">↓</button>
+</div>
+
+<script>
+  (function () {
+    const upBtn = document.getElementById("scroll-up-btn");
+    const downBtn = document.getElementById("scroll-down-btn");
+    if (upBtn) {
+      upBtn.addEventListener("click", function () {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    }
+    if (downBtn) {
+      downBtn.addEventListener("click", function () {
+        window.scrollTo({ top: document.documentElement.scrollHeight, behavior: "smooth" });
+      });
+    }
+  })();
+</script>
 <body>
     <a class="skip" href="#main">Skip to content</a>
 
@@ -344,10 +863,8 @@
                     <h1>Business Experience.<br><span>Modern Digital Solutions.</span></h1>
 
                     <p class="lead">
-                        25+ years of executive leadership across diverse corporate sectors.
-                        Over the last few years, my work has expanded into AI integration,
-                        n8n/Make automation, and enterprise web architectures to help
-                        businesses improve operations and grow.
+                        With 25+ years of hands-on executive leadership—serving as Second-in-Command reporting directly to Managing Directors across multi-sector enterprises—I translate proven operational governance into AI integration, n8n/Make workflow automation, full-stack web development, and AI-powered cybersecurity. From Amazon Review Analysis
+                         Intelligence Report Agent and AI career suites to resilient web and security systems, I help businesses streamline operations, protect digital assets, and scale with confidence.
                     </p>
 
                     <div class="buttons">
@@ -362,7 +879,8 @@
                     <div class="stats">
                         <div><strong>25+ Years</strong><small>Corporate leadership</small></div>
                         <div><strong>Recent Years</strong><small>AI &amp; automation</small></div>
-                        <div><strong>7 Projects</strong><small>Portfolio collection</small></div>
+                        <div><strong>8 Projects</strong>
+<span>Portfolio collection</small></div>
                     </div>
                 </div>
 
@@ -371,13 +889,20 @@
                     <h2>Mustafizur Rahman</h2>
                     <p>AI Integration, Automation &amp; Cybersecurity</p>
                     <div>
-                        <span class="tag">n8n / Make</span>
-                        <span class="tag">WordPress</span>
-                        <span class="tag">Shopify</span>
-                        <span class="tag">AI APIs</span>
-                        <span class="tag">Cybersecurity</span>
-                    </div>
-                    <div class="buttons" style="justify-content:center">
+                      <div class="profile-tags">
+ <div class="profile-tags">
+  <span class="tag-pill">n8n / Make</span>
+  <span class="tag-pill">WordPress</span>
+  <span class="tag-pill">Shopify</span>
+  <span class="tag-pill">AI APIs</span>
+  <span class="tag-pill">Cybersecurity</span>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 10px; margin-bottom: 16px;">
+  <a <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 10px; margin-bottom: 16px;">
+  <a href="file:///C:/Users/user/Desktop/mn-tech-ai%20projects/mntechai/amazon-review-demo%20index.html" target="_blank" rel="noopener noreferrer" style="display: inline-block; padding: 6px 14px; border-radius: 999px; background: rgba(99, 102, 241, 0.16); border: 1px solid rgba(129, 140, 248, 0.42); color: #e2e8f0; font-size: 12px; font-weight: 500; line-height: 1.3; text-decoration: none;">Amazon Review Analysis Intelligence Report Agent ↗</a>
+  <a href="file:///C:/Users/user/Desktop/mn-tech-ai%20projects/Advanced%20AI%20Dashboard/mntech-career-english.html" target="_blank" rel="noopener noreferrer" style="display: inline-block; padding: 6px 14px; border-radius: 999px; background: rgba(99, 102, 241, 0.16); border: 1px solid rgba(129, 140, 248, 0.42); color: #e2e8f0; font-size: 12px; font-weight: 500; line-height: 1.3; text-decoration: none;">MN Tech.ai Talent &amp; Career Intelligence Suite ↗</a>
+</div>
+</div>  
+</div>
                         <a class="btn primary" href="#contact">Get in Touch</a>
                     </div>
                 </aside>
@@ -396,13 +921,10 @@
                 <span class="eyebrow">About MN Tech.ai</span>
                 <h2>Executive Experience Meets Digital Execution</h2>
                 <p>
-                    With over 25 years of hands-on executive leadership—reporting directly to Managing Directors as Second-in-Command across multi-sector enterprises and managing 800+ security personnel overall (including 350 security guards at HREL Group alongside 1,200+ engineers, staff, and contractors)—Mustafizur Rahman, founder of MN Tech.ai, brings proven governance and practical risk discipline to the digital space.
+                    With 25+ years of hands-on executive leadership—serving as Second-in-Command reporting directly to Managing Directors across multi-sector enterprises—I bring proven operational governance and strategic discipline to the digital space as the founder of MN Tech.ai. Over my corporate career, I led full-scale administration, HR, project operations, and cross-functional teams of 1,200+ engineers, staff, and contractors—including dedicated corporate security operations of 600+ personnel across company facilities and projects (350+ at HREL Group alone).
                 </p>
                 <p>
-                    Today, I combine AI integration, workflow automation, full-stack web
-                    development, and AI-powered cybersecurity to protect websites, harden
-                    accounts and domains, and streamline business operations shaped around
-                    practical business needs worldwide.
+                   Today, I translate that same executive accountability into AI integration, workflow automation, full-stack web development, and AI-powered cybersecurity—delivering practical systems such as the Amazon Review Analysis Intelligence Report Agent, MN Tech.ai Talent & Career Intelligence Suite, web hardening, and actionable security audits alongside smart web and workflow solutions to help businesses worldwide streamline operations, protect digital assets, and scale with confidence. 
                 </p>
             </div>
         </section>
@@ -471,38 +993,61 @@
                         <p class="price">$80 <small>starting price</small></p>
                         <div class="buttons"><a class="btn primary" href="#contact">Discuss Scope</a></div>
                     </article>
+<article class="service-card">
+  <h3>Amazon Review Analysis Intelligence Report Agent</h3>
+  <p>Actionable customer sentiment analysis, top complaints vs. praised features, listing optimization tips, and compliant seller reply templates tailored for product growth.</p>
+  <div class="service-price">
+    <span class="price-amount">$50</span>
+    <span class="price-note">starting price</span>
+  </div>
+  <a href="#contact" class="btn btn-secondary">Discuss Scope</a>
+</article>
+<article class="service-card" style="background:#111624; border:1px solid rgba(255,255,255,0.14); border-radius:16px; padding:24px; display:flex; flex-direction:column;">
+  <h3>MN Tech.ai Talent &amp; Career Intelligence Suite</h3>
+  <p>Resume-to-JD ATS match scoring, tailored resumes and cover letters, AI mock interview workflows, and multi-candidate recruiter ranking powered by AI APIs.</p>
+  <div style="margin-top:auto; padding-top:12px; font-weight:700; color:#f3c64f;">$70 <span style="font-weight:400; font-size:13px;">starting price</span></div>
+  <a href="#contact" style="display:inline-flex; align-items:center; justify-content:center; width:fit-content; margin-top:12px; padding:10px 16px; border-radius:10px; background:#6366f1; color:#ffffff; text-decoration:none; font-weight:600;">Discuss Scope</a>
+</article>
+                <div class="cyber-wide-card" style="grid-column: 1 / -1; width: 100%; box-sizing: border-box; padding: 28px; border-radius: 16px; border: 1px solid rgba(212, 175, 55, 0.35); background: #0b0f19;">
+  <div style="margin-bottom: 22px;">
+    <h3 style="margin: 0 0 8px 0; color: #f8fafc;">AI-Powered Cybersecurity &amp; Web Hardening</h3>
+    <p style="margin: 0; color: #cbd5e1; line-height: 1.6;">Practical web protection, domain email security, and access hardening built to keep business websites, accounts, and automated workflows resilient.</p>
+  </div>
 
-                    <article class="card service service-wide-right">
-                        <h3>AI-Powered Cybersecurity &amp; Web Hardening</h3>
-                        <p>Practical web protection, domain email security, and access hardening built to keep business websites, accounts, and automated workflows resilient.</p>
-                        <ul class="service-vertical-stack">
-                            <li>
-                                <strong>Website &amp; DNS Protection</strong>
-                                <span>Cloudflare configuration, SSL/TLS enforcement, and firewall/bot mitigation.</span>
-                            </li>
-                            <li>
-                                <strong>Email Authentication</strong>
-                                <span>SPF, DKIM, and DMARC setup to prevent spoofing and protect domain reputation.</span>
-                            </li>
-                            <li>
-                                <strong>Account &amp; Workflow Security</strong>
-                                <span>Two-factor authentication (2FA), least-privilege access, and API/webhook safety.</span>
-                            </li>
-                            <li>
-                                <strong>Security Audit &amp; Hardening</strong>
-                                <span>Actionable vulnerability checks and clear remediation steps for growing businesses.</span>
-                            </li>
-                        </ul>
-                        <p class="price">$60 <small>starting price</small></p>
-                        <div class="buttons"><a class="btn primary" href="#contact">Discuss Scope</a></div>
-                    </article>
-                </div>
+  <div class="cyber-4-grid" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; width: 100%;">
+    <div style="padding: 16px; border-radius: 12px; border: 1px solid rgba(212, 175, 55, 0.25); background: rgba(255, 255, 255, 0.02); min-width: 0; box-sizing: border-box;">
+      <strong style="display: block; margin-bottom: 8px; color: #D4AF37;">Website &amp; DNS Protection</strong>
+      <span style="display: block; font-size: 0.92rem; line-height: 1.5; color: #cbd5e1;">Cloudflare configuration, SSL/TLS enforcement, and firewall/bot mitigation.</span>
+    </div>
 
-                <p style="text-align:center;font-size:13px">
-                    Starting prices cover limited-scope work. Hosting, domains,
-                    subscriptions, API usage, and other third-party charges are
-                    separate where applicable.
-                </p>
+    <div style="padding: 16px; border-radius: 12px; border: 1px solid rgba(212, 175, 55, 0.25); background: rgba(255, 255, 255, 0.02); min-width: 0; box-sizing: border-box;">
+      <strong style="display: block; margin-bottom: 8px; color: #D4AF37;">Email Authentication</strong>
+      <span style="display: block; font-size: 0.92rem; line-height: 1.5; color: #cbd5e1;">SPF, DKIM, and DMARC setup to prevent spoofing and protect domain reputation.</span>
+    </div>
+
+    <div style="padding: 16px; border-radius: 12px; border: 1px solid rgba(212, 175, 55, 0.25); background: rgba(255, 255, 255, 0.02); min-width: 0; box-sizing: border-box;">
+      <strong style="display: block; margin-bottom: 8px; color: #D4AF37;">Account &amp; Workflow Security</strong>
+      <span style="display: block; font-size: 0.92rem; line-height: 1.5; color: #cbd5e1;">Two-factor authentication (2FA), least-privilege access, and API/webhook safety.</span>
+    </div>
+
+    <div style="padding: 16px; border-radius: 12px; border: 1px solid rgba(212, 175, 55, 0.25); background: rgba(255, 255, 255, 0.02); min-width: 0; box-sizing: border-box;">
+      <strong style="display: block; margin-bottom: 8px; color: #D4AF37;">Security Audit &amp; Hardening</strong>
+      <span style="display: block; font-size: 0.92rem; line-height: 1.5; color: #cbd5e1;">Actionable vulnerability checks and clear remediation steps for growing businesses.</span>
+    </div>
+  </div>
+
+  <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-top: 22px; padding-top: 18px; border-top: 1px solid rgba(212, 175, 55, 0.2);">
+    <div style="font-size: 1.25rem; font-weight: 700; color: #D4AF37;">
+      $60 <span style="font-size: 0.9rem; font-weight: 500; color: #cbd5e1;">starting price</span>
+    </div>
+    <a class="btn primary" href="file:///C:/Users/user/Desktop/mn-tech-ai%20projects/mntechai/index%20(7).html#contact" style="display: inline-block; padding: 10px 18px; border-radius: 8px; background: #D4AF37; color: #0b0f19; font-weight: 600; text-decoration: none;">Discuss Scope</a>
+  </div>
+
+  <p style="margin: 14px 0 0 0; font-size: 0.85rem; line-height: 1.5; color: #94a3b8;">
+    Starting prices cover limited-scope work. Hosting, domains, subscriptions, API usage, and other third-party charges are separate where applicable.
+  </p>
+</div>
+              
             </div>
         </section>
 
@@ -510,7 +1055,8 @@
             <div class="container">
                 <div class="section-heading">
                     <span class="eyebrow">Portfolio</span>
-                    <h2>Selected Websites &amp; Demo Projects</h2>
+                    <h2>Selected Websites &amp; Demo Projects</h2><div class="portfolio-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; align-items: stretch;">
+</div>
                     <p>
                         Explore my project collection. Demo and concept projects
                         are presented as samples, not as paid client engagements.
@@ -568,38 +1114,51 @@
                             <a class="btn" href="https://github.com/mustafiz330352-sys" target="_blank" rel="noopener noreferrer">View Code ↗</a>
                         </div>
                     </article>
+<article class="project-card" style="position: static; width: 100%; min-width: 0; height: auto; box-sizing: border-box;">
+  <p class="project-tag">AI Agent · Review Intelligence ENTERPRISE</p>
+  <h3>Amazon Review Analysis Intelligence Report Agent</h3>
+  <p>Actionable customer sentiment analysis, top complaints vs. praised features, listing optimization tips, and compliant seller reply templates.</p>
+  <div class="project-links">
+    <a class="btn" href="./amazon-review-report-demo.html" target="_blank" rel="noopener noreferrer">Open Report Demo ↗</a>
+  </div>
+</article>
 
-                    <article class="card project">
-                        <span class="project-type">AI Tool · Career &amp; Hiring</span>
-                        <h3>MN Tech.ai Talent &amp; Career Intelligence Suite</h3>
-                        <p>Resume-to-JD ATS Match Score, Resume &amp; Cover Letter Tailor, AI Mock Interviewer, and Multi-Candidate Recruiter Ranking powered by Gemini API.</p>
-                        <div class="buttons">
-                            <a class="btn primary" href="file:///C:/Users/user/Desktop/Advanced%20AI%20Dashboard/mntech-career-english.html" target="_blank" rel="noopener noreferrer">Open English App ↗</a>
-                            <a class="btn" href="file:///C:/Users/user/Desktop/Advanced%20AI%20Dashboard/AI%20Resume%20Matcher%20App%20Development%20Bangla.html" target="_blank" rel="noopener noreferrer">বাংলা ভার্সন ↗</a>
-                        </div>
-                    </article>
+<article class="project-card" style="position: static; width: 100%; min-width: 0; height: auto; box-sizing: border-box;">
+  <p class="project-tag">AI Tool · Career &amp; Hiring</p>
+  <h3>MN Tech.ai Talent &amp; Career Intelligence Suite</h3>
+  <p>Resume-to-JD ATS Match Score, Resume &amp; Cover Letter Tailor, AI Mock Interviewer, and Multi-Candidate Recruiter Ranking powered by Gemini API.</p>
+  <div class="project-links">
+    <a class="btn" href="./mntech-career-english.html" target="_blank" rel="noopener noreferrer">Open English App ↗</a>
+    <a class="btn" href="./mntech-career-bangla.html" target="_blank" rel="noopener noreferrer">বাংলা ভার্সন ↗</a>
+  </div>
+</article>
 
-                    <article class="card project">
-                        <span class="project-type">Business · My own website</span>
-                        <h3>MN Tech.ai</h3>
-                        <p>My own service and portfolio website for AI integration, automation, and web development.</p>
-                        <div class="buttons">
-                            <a class="btn primary" href="https://mntechai.netlify.app/" target="_blank" rel="noopener noreferrer">View Live Site ↗</a>
-                            <a class="btn" href="https://github.com/mustafiz330352-sys/mntechai" target="_blank" rel="noopener noreferrer">View Code ↗</a>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
+<article class="project-card" style="position: static; width: 100%; min-width: 0; height: auto; box-sizing: border-box;">
+  <p class="project-tag">Business · My own website</p>
+  <h3>MN Tech.ai</h3>
+  <p>My own service and portfolio website for AI integration, automation, and web development.</p>
+  <div class="project-links">
+    <a class="btn" href="https://mntechai.netlify.app/" target="_blank" rel="noopener noreferrer">View Live Site ↗</a>
+    <a class="btn" href="https://github.com/mustafiz330352-sys" target="_blank" rel="noopener noreferrer">View Code ↗</a>
+  </div>
+</article>
+</div>
+</div>
+</section>
 
-        <section id="location">
-            <div class="container">
-                <span class="eyebrow">Location</span>
-                <h2>Based in Dhaka, Bangladesh</h2>
-                <p>Available to discuss remote projects with businesses worldwide.</p>
-                <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Dhaka%2C%20Bangladesh" target="_blank" rel="noopener noreferrer">View Dhaka on Google Maps ↗</a>
-            </div>
-        </section>
+<section id="location" style="position: static; clear: both; padding: 52px 0; border-top: 1px solid rgba(212, 175, 55, 0.2);">
+  <div class="container">
+    <p style="margin: 0 0 6px 0; font-size: 0.85rem; letter-spacing: 0.08em; color: #D4AF37;">LOCATION</p>
+    <h2 style="margin: 0 0 10px 0;">Dhaka, Bangladesh — Serving Clients Worldwide</h2>
+    <p style="margin: 0 0 18px 0;">
+      Based in Dhaka, Bangladesh, partnering remotely with businesses across the US, UK, Canada, Australia, Europe, and the Middle East via email, WhatsApp, and scheduled video/voice calls.
+    </p>
+    <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+      <a class="btn primary" href="#contact">Get in Touch</a>
+      <a class="btn" href="https://wa.me/8801711330352" target="_blank" rel="noopener noreferrer">WhatsApp Direct ↗</a>
+    </div>
+  </div>
+</section>
 
         <section id="contact" class="subtle">
             <div class="container">
@@ -646,7 +1205,7 @@
         <div class="container">
             <a class="logo" href="#home" style="margin-bottom: 15px; display: inline-flex;">
                 <span class="logo-box">
-                    <svg viewBox="0 0 24 24"><path d="M11 21v-7H7l7-12v7h4l-7 12z"/></svg>
+                    <svg viewBox="0 0 24 24"><path d="M11 21v-7H7l7-12v7h4l-Analysis 12z"/></svg>
                 </span>
                 <span>MN Tech.ai</span>
             </a>
